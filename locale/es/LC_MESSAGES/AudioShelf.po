@@ -1,9 +1,10 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: AudioShelf\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-02-23 02:19+0330\n"
-"PO-Revision-Date: 2026-03-14 17:25-0300\n"
+"PO-Revision-Date: 2026-12-28 10:03-0300\n"
 "Last-Translator: \n"
 "Language-Team: Spanish\n"
 "Language: es\n"
@@ -11,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 
 #: AudioShelf.py:104
 #, python-brace-format
@@ -21,7 +22,7 @@ msgid ""
 "{0}"
 msgstr ""
 "Se produjo un error crítico. AudioShelf debe cerrarse.\n"
-"Consulta el archivo de registro para obtener más detalles:\n"
+"Consulte el archivo de registro para obtener más detalles:\n"
 "{0}"
 
 #: AudioShelf.py:106
@@ -68,14 +69,10 @@ msgstr "Versión {0}"
 #: dialogs/about_dialog.py:51
 msgid ""
 "A specialized audiobook manager designed for precision and accessibility.\n"
-"Unlike generic media players, AudioShelf treats every book as a unique "
-"entity, preserving its independent progress, history, and playback settings."
+"Unlike generic media players, AudioShelf treats every book as a unique entity, preserving its independent progress, history, and playback settings."
 msgstr ""
-"Un gestor de audiolibros especializado diseñado para la precisión y la "
-"accesibilidad.\n"
-"A diferencia de los reproductores multimedia genéricos, AudioShelf trata "
-"cada libro como una entidad única, preservando su progreso, historial y "
-"ajustes de reproducción independientes."
+"Un gestor de audiolibros especializado diseñado para la precisión y la accesibilidad.\n"
+"A diferencia de los reproductores multimedia genéricos, AudioShelf trata cada libro como una entidad única, preservando su progreso, historial y ajustes de reproducción independientes."
 
 #: dialogs/about_dialog.py:58
 msgid "Copyright (c) 2025-2026 Mehdi Rajabi. Released under GNU GPL v3."
@@ -106,10 +103,8 @@ msgstr "Copiar dirección de correo electrónico"
 msgid "Email address"
 msgstr "Dirección de correo electrónico"
 
-#: dialogs/about_dialog.py:89 dialogs/bookmark_list_dialog.py:53
-#: dialogs/donate_dialog.py:50 dialogs/properties_dialog.py:50
-#: dialogs/shortcuts_dialog.py:28 dialogs/user_guide_dialog.py:31
-#: dialogs/whats_new_dialog.py:38
+#: dialogs/about_dialog.py:89 dialogs/bookmark_list_dialog.py:53 dialogs/donate_dialog.py:50 dialogs/properties_dialog.py:50 dialogs/shortcuts_dialog.py:28
+#: dialogs/user_guide_dialog.py:31 dialogs/whats_new_dialog.py:38
 msgid "&Close"
 msgstr "&Cerrar"
 
@@ -138,9 +133,7 @@ msgstr "&Nota (Opcional):"
 msgid "&OK"
 msgstr "&Aceptar"
 
-#: dialogs/bookmark_dialog.py:34 dialogs/filelist_dialog.py:42
-#: dialogs/goto_dialog.py:44 dialogs/goto_file_dialog.py:43
-#: dialogs/settings_dialog.py:54 dialogs/sleep_timer_dialog.py:99
+#: dialogs/bookmark_dialog.py:34 dialogs/filelist_dialog.py:42 dialogs/goto_dialog.py:44 dialogs/goto_file_dialog.py:43 dialogs/settings_dialog.py:54 dialogs/sleep_timer_dialog.py:99
 msgid "&Cancel"
 msgstr "&Cancelar"
 
@@ -176,8 +169,7 @@ msgstr "&Ir al marcador"
 msgid "&Delete Bookmark"
 msgstr "&Eliminar marcador"
 
-#: dialogs/bookmark_list_dialog.py:90 frames/player/navigation.py:80
-#: frames/player/navigation.py:113
+#: dialogs/bookmark_list_dialog.py:90 frames/player/navigation.py:80 frames/player/navigation.py:113
 msgid "(No Title)"
 msgstr "(Sin título)"
 
@@ -190,9 +182,7 @@ msgstr "Error al cargar los marcadores."
 msgid "Are you sure you want to delete bookmark '{0}'?"
 msgstr "¿Confirmar la eliminación del marcador '{0}'?"
 
-#: dialogs/bookmark_list_dialog.py:123
-#: frames/library/actions/shelf_actions.py:133
-#: frames/player/equalizer_frame.py:293
+#: dialogs/bookmark_list_dialog.py:123 frames/library/actions/shelf_actions.py:133 frames/player/equalizer_frame.py:293
 msgid "Confirm Delete"
 msgstr "Confirmar eliminación"
 
@@ -213,12 +203,8 @@ msgid "Support Development"
 msgstr "Apoyar el desarrollo"
 
 #: dialogs/donate_dialog.py:31
-msgid ""
-"If you find AudioShelf useful, you can support its development via "
-"cryptocurrency:"
-msgstr ""
-"Si AudioShelf le resulta útil, puede apoyar su desarrollo mediante "
-"criptomonedas:"
+msgid "If you find AudioShelf useful, you can support its development via cryptocurrency:"
+msgstr "Si AudioShelf le resulta útil, puede apoyar su desarrollo mediante criptomonedas:"
 
 #: dialogs/donate_dialog.py:80
 #, python-brace-format
@@ -252,7 +238,7 @@ msgstr "Ir a..."
 
 #: dialogs/goto_dialog.py:34
 msgid "Enter time (e.g., 1:30:10, 45:20, or 300) or percentage (e.g., 50%)."
-msgstr "Introducir tiempo (ej. 1:30:10, 45:20 o 300) o porcentaje (ej. 50%)."
+msgstr "Introduzca tiempo (ej. 1:30:10, 45:20 o 300) o porcentaje (ej. 50%)."
 
 #: dialogs/goto_dialog.py:43 dialogs/goto_file_dialog.py:42
 msgid "&Go"
@@ -264,7 +250,7 @@ msgstr "Formato no válido."
 
 #: dialogs/goto_dialog.py:70
 msgid "Invalid format. Please enter time as HH:MM:SS or percentage as 50%."
-msgstr "Formato no válido. Introducir HH:MM:SS o el porcentaje como 50%."
+msgstr "Formato no válido. Introduzca HH:MM:SS o el porcentaje como 50%."
 
 #: dialogs/goto_dialog.py:71 dialogs/goto_file_dialog.py:72
 msgid "Invalid Input"
@@ -277,7 +263,7 @@ msgstr "Ir al número de archivo"
 #: dialogs/goto_file_dialog.py:33
 #, python-brace-format
 msgid "Enter file number (1 to {0}):"
-msgstr "Introducir número de archivo (1 a {0}):"
+msgstr "Introduzca número de archivo (1 a {0}):"
 
 #: dialogs/goto_file_dialog.py:69
 msgid "Invalid number."
@@ -286,7 +272,7 @@ msgstr "Número no válido."
 #: dialogs/goto_file_dialog.py:71
 #, python-brace-format
 msgid "Invalid format. Please enter a number between 1 and {0}."
-msgstr "Formato no válido. Introducir un número entre 1 y {0}."
+msgstr "Formato no válido. Introduzca un número entre 1 y {0}."
 
 #: dialogs/properties_dialog.py:20
 msgid "Calculating..."
@@ -300,8 +286,7 @@ msgstr "Propiedades del libro"
 msgid "Error Loading Book"
 msgstr "Error al cargar el libro"
 
-#: dialogs/properties_dialog.py:76 frames/library/history_manager.py:149
-#: frames/library/search_handlers.py:258
+#: dialogs/properties_dialog.py:76 frames/library/history_manager.py:149 frames/library/search_handlers.py:258
 msgid "Unknown"
 msgstr "Desconocido"
 
@@ -378,8 +363,7 @@ msgstr "Tamaño total"
 msgid "Shelf"
 msgstr "Estante"
 
-#: dialogs/properties_dialog.py:136 frames/library_frame.py:174
-#: frames/library_frame.py:175
+#: dialogs/properties_dialog.py:136 frames/library_frame.py:174 frames/library_frame.py:175
 msgid "History"
 msgstr "Historial"
 
@@ -387,8 +371,7 @@ msgstr "Historial"
 msgid "Last Played"
 msgstr "Última reproducción"
 
-#: dialogs/settings/accessibility.py:13 dialogs/settings/accessibility.py:60
-#: nvda_controller.py:157
+#: dialogs/settings/accessibility.py:13 dialogs/settings/accessibility.py:60 nvda_controller.py:157
 msgid "Full"
 msgstr "Completo"
 
@@ -402,18 +385,15 @@ msgstr "Silencioso"
 
 #: dialogs/settings/accessibility.py:31
 msgid "Screen Reader Feedback"
-msgstr "Comentarios del lector de pantalla"
+msgstr "Anuncios del lector de pantalla"
 
 #: dialogs/settings/accessibility.py:37
 msgid "Feedback Level"
-msgstr "Nivel de comentarios"
+msgstr "Nivel de detalle de los anuncios"
 
 #: dialogs/settings/accessibility.py:48
-msgid ""
-"Announce feedback for global media keys (e.g., Volume) even when the player "
-"is hidden."
-msgstr ""
-"Anunciar teclas multimedia (ej.: Volumen) incluso con el reproductor oculto."
+msgid "Announce feedback for global media keys (e.g., Volume) even when the player is hidden."
+msgstr "Anunciar teclas multimedia (ej.: Volumen) incluso con el reproductor oculto."
 
 #: dialogs/settings/general.py:24
 msgid "Language"
@@ -455,20 +435,15 @@ msgstr "Actualizaciones"
 msgid "Automatically check for updates on startup"
 msgstr "Buscar actualizaciones automáticamente al iniciar"
 
-#: dialogs/settings/library_view.py:13 frames/library/hotkey_manager.py:232
-#: frames/library/list_manager.py:74
+#: dialogs/settings/library_view.py:13 frames/library/hotkey_manager.py:232 frames/library/list_manager.py:74
 msgid "Pinned Books"
 msgstr "Libros fijados"
 
-#: dialogs/settings/library_view.py:14 frames/library/list_manager.py:78
-#: frames/library/list_manager.py:146 frames/library/list_manager.py:147
-#: frames/library/list_manager.py:348
+#: dialogs/settings/library_view.py:14 frames/library/list_manager.py:78 frames/library/list_manager.py:146 frames/library/list_manager.py:147 frames/library/list_manager.py:348
 msgid "All Books"
 msgstr "Todos los libros"
 
-#: dialogs/settings/library_view.py:15 frames/library/hotkey_manager.py:252
-#: frames/library/list_manager.py:80 frames/library/list_manager.py:153
-#: frames/library/list_manager.py:154
+#: dialogs/settings/library_view.py:15 frames/library/hotkey_manager.py:252 frames/library/list_manager.py:80 frames/library/list_manager.py:153 frames/library/list_manager.py:154
 msgid "Finished Books"
 msgstr "Libros finalizados"
 
@@ -495,17 +470,15 @@ msgstr "Cerrar el reproductor"
 
 #: dialogs/settings/playback.py:33
 msgid "Always (Disabled Threshold)"
-msgstr "Siempre (Desactivado)"
+msgstr "Siempre (sin umbral)"
 
 #: dialogs/settings/playback.py:34
 #, python-brace-format
 msgid "{0} minute"
 msgstr "{0} minuto"
 
-#: dialogs/settings/playback.py:35 dialogs/settings/playback.py:36
-#: dialogs/settings/playback.py:37 dialogs/settings/playback.py:38
-#: dialogs/settings/playback.py:39 dialogs/settings/playback.py:45
-#: dialogs/settings/playback.py:46 dialogs/sleep_timer_dialog.py:127
+#: dialogs/settings/playback.py:35 dialogs/settings/playback.py:36 dialogs/settings/playback.py:37 dialogs/settings/playback.py:38 dialogs/settings/playback.py:39
+#: dialogs/settings/playback.py:45 dialogs/settings/playback.py:46 dialogs/sleep_timer_dialog.py:127
 #, python-brace-format
 msgid "{0} minutes"
 msgstr "{0} minutos"
@@ -529,10 +502,8 @@ msgid "Auto-Rewind Settings"
 msgstr "Ajustes de retroceso automático"
 
 #: dialogs/settings/playback.py:58
-msgid ""
-"To help you remember the story, AudioShelf can jump back slightly after a "
-"break."
-msgstr "Retroceder ligeramente tras una pausa."
+msgid "To help you remember the story, AudioShelf can jump back slightly after a break."
+msgstr "Para ayudarle a recordar la historia, AudioShelf puede retroceder un poco tras una pausa."
 
 #: dialogs/settings/playback.py:63
 msgid "Only if the break was longer than:"
@@ -578,33 +549,27 @@ msgstr "Salto largo hacia adelante (Ctrl+Flecha derecha) (minutos):"
 msgid "Long Seek Backward (Ctrl+Left) (minutes):"
 msgstr "Salto largo hacia atrás (Ctrl+Flecha izquierda) (minutos):"
 
-#: dialogs/settings/sleeptimer.py:17 dialogs/sleep_timer_dialog.py:144
-#: frames/player/info.py:127
+#: dialogs/settings/sleeptimer.py:17 dialogs/sleep_timer_dialog.py:144 frames/player/info.py:127
 msgid "Pause playback"
 msgstr "Pausar reproducción"
 
-#: dialogs/settings/sleeptimer.py:18 dialogs/sleep_timer_dialog.py:145
-#: frames/player/info.py:128
+#: dialogs/settings/sleeptimer.py:18 dialogs/sleep_timer_dialog.py:145 frames/player/info.py:128
 msgid "Close player"
 msgstr "Cerrar el reproductor"
 
-#: dialogs/settings/sleeptimer.py:19 dialogs/sleep_timer_dialog.py:146
-#: frames/player/info.py:129
+#: dialogs/settings/sleeptimer.py:19 dialogs/sleep_timer_dialog.py:146 frames/player/info.py:129
 msgid "Close AudioShelf"
 msgstr "Cerrar AudioShelf"
 
-#: dialogs/settings/sleeptimer.py:20 dialogs/sleep_timer_dialog.py:147
-#: frames/player/info.py:130 utils.py:68
+#: dialogs/settings/sleeptimer.py:20 dialogs/sleep_timer_dialog.py:147 frames/player/info.py:130 utils.py:68
 msgid "Sleep computer"
 msgstr "Suspender el equipo"
 
-#: dialogs/settings/sleeptimer.py:21 dialogs/sleep_timer_dialog.py:148
-#: frames/player/info.py:131 utils.py:69
+#: dialogs/settings/sleeptimer.py:21 dialogs/sleep_timer_dialog.py:148 frames/player/info.py:131 utils.py:69
 msgid "Hibernate computer"
 msgstr "Hibernar el equipo"
 
-#: dialogs/settings/sleeptimer.py:22 dialogs/sleep_timer_dialog.py:149
-#: frames/player/info.py:132 utils.py:70
+#: dialogs/settings/sleeptimer.py:22 dialogs/sleep_timer_dialog.py:149 frames/player/info.py:132 utils.py:70
 msgid "Shutdown computer"
 msgstr "Apagar el equipo"
 
@@ -622,7 +587,7 @@ msgstr "Mostrar confirmación con tiempo (2 min)"
 
 #: dialogs/settings/sleeptimer.py:46
 msgid "Quick Sleep Timer Defaults (T Key)"
-msgstr "Ajustes del temporizador de apagado (Tecla T)"
+msgstr "Valores predeterminados del temporizador rápido (tecla T)"
 
 #: dialogs/settings/sleeptimer.py:52
 msgid "Default Duration (minutes):"
@@ -634,7 +599,7 @@ msgstr "Acción predeterminada:"
 
 #: dialogs/settings/sleeptimer.py:65
 msgid "Default OS Action Mode:"
-msgstr "Acción predeterminada del SO:"
+msgstr "Modo predeterminado para acciones del sistema:"
 
 #: dialogs/settings_dialog.py:24 dialogs/shortcuts_dialog.py:63
 msgid "Settings"
@@ -670,7 +635,7 @@ msgstr "Configuración guardada."
 
 #: dialogs/settings_dialog.py:86
 msgid "Language change detected. Please restart the application."
-msgstr "Cambio de idioma detectado. Por favor reinicie la aplicación."
+msgstr "Cambio de idioma detectado. Por favor, reinicie la aplicación."
 
 #: dialogs/settings_dialog.py:88
 msgid "Language changes will take effect after you restart AudioShelf."
@@ -716,8 +681,7 @@ msgstr "Añadir archivo individual"
 msgid "Paste Book from Clipboard"
 msgstr "Pegar libro desde el portapapeles"
 
-#: dialogs/shortcuts_dialog.py:55 frames/library/actions/shelf_actions.py:50
-#: frames/library/menu_handlers.py:30
+#: dialogs/shortcuts_dialog.py:55 frames/library/actions/shelf_actions.py:50 frames/library/menu_handlers.py:30
 msgid "Create New Shelf"
 msgstr "Crear nuevo estante"
 
@@ -1133,8 +1097,7 @@ msgstr "Confirmación de acción"
 
 #: dialogs/timed_action_dialog.py:34
 msgid "The sleep timer has expired. The following action will be performed:"
-msgstr ""
-"El temporizador de apagado ha finalizado. Se ejecutará la siguiente acción:"
+msgstr "El temporizador de apagado ha finalizado. Se ejecutará la siguiente acción:"
 
 #: dialogs/timed_action_dialog.py:48
 msgid "&Cancel Action"
@@ -1159,11 +1122,8 @@ msgid "30 seconds remaining"
 msgstr "30 segundos restantes"
 
 #: dialogs/user_guide_dialog.py:64
-msgid ""
-"Error: User Guide file (help.txt) was not found in the locale directory."
-msgstr ""
-"Error: No se encontró el archivo de la Guía del usuario (help.txt) en el "
-"directorio."
+msgid "Error: User Guide file (help.txt) was not found in the locale directory."
+msgstr "Error: No se encontró el archivo de la Guía del usuario (help.txt) en el directorio."
 
 #: dialogs/user_guide_dialog.py:66
 msgid "Error loading User Guide"
@@ -1195,7 +1155,7 @@ msgstr "No se pueden renombrar varios elementos a la vez."
 
 #: frames/library/actions/book_actions.py:52
 msgid "Enter new name for book:"
-msgstr "Introducir un nombre para el libro:"
+msgstr "Introduzca un nombre para el libro:"
 
 #: frames/library/actions/book_actions.py:52
 msgid "Rename Book"
@@ -1233,40 +1193,29 @@ msgstr "No se encontró la ubicación del libro."
 msgid "Cannot update location for multiple items at once."
 msgstr "No se puede actualizar la ubicación de varios elementos a la vez."
 
-#: frames/library/actions/book_actions.py:132
-#: frames/library/menu_handlers.py:285 frames/library/task_handlers.py:48
-#: frames/library/task_handlers.py:65 frames/library/task_handlers.py:89
+#: frames/library/actions/book_actions.py:132 frames/library/menu_handlers.py:285 frames/library/task_handlers.py:48 frames/library/task_handlers.py:65 frames/library/task_handlers.py:89
 msgid "Already scanning. Please wait."
-msgstr "Escaneo en curso. Por favor espere."
+msgstr "Escaneo en curso. Por favor, espere."
 
 #: frames/library/actions/book_actions.py:135
 #, python-brace-format
 msgid "Choose the NEW location for book '{0}'..."
-msgstr "Seleccionar la NUEVA ubicación para el libro '{0}'..."
+msgstr "Seleccione la NUEVA ubicación para el libro '{0}'..."
 
 #: frames/library/actions/book_actions.py:141
 msgid "Scanning new location..."
 msgstr "Escaneando nueva ubicación..."
 
-#: frames/library/actions/book_actions.py:150
-#: frames/library/task_handlers.py:115
+#: frames/library/actions/book_actions.py:150 frames/library/task_handlers.py:115
 msgid "Error starting scan."
 msgstr "Error al iniciar el escaneo."
 
 #: frames/library/actions/book_actions.py:169
 #, python-brace-format
-msgid ""
-"Are you sure you want to remove '{0}' from your library? (Files will NOT be "
-"deleted)"
-msgid_plural ""
-"Are you sure you want to remove {0} books from your library? (Files will NOT "
-"be deleted)"
-msgstr[0] ""
-"¿Confirmar la eliminación de '{0}' de la biblioteca? (Los archivos NO se "
-"eliminarán)"
-msgstr[1] ""
-"¿Confirmar la eliminación de {0} libros de la biblioteca? (Los archivos NO "
-"se eliminarán)"
+msgid "Are you sure you want to remove '{0}' from your library? (Files will NOT be deleted)"
+msgid_plural "Are you sure you want to remove {0} books from your library? (Files will NOT be deleted)"
+msgstr[0] "¿Confirmar la eliminación de '{0}' de la biblioteca? (Los archivos NO se eliminarán)"
+msgstr[1] "¿Confirmar la eliminación de {0} libros de la biblioteca? (Los archivos NO se eliminarán)"
 
 #: frames/library/actions/book_actions.py:174
 msgid "Confirm Remove"
@@ -1286,20 +1235,16 @@ msgstr "Error al eliminar los libros."
 #: frames/library/actions/book_actions.py:209
 #, python-brace-format
 msgid ""
-"WARNING: You are about to permanently delete '{0}' and all its files from "
-"your computer.\n"
+"WARNING: You are about to permanently delete '{0}' and all its files from your computer.\n"
 "This action CANNOT be undone."
 msgid_plural ""
-"WARNING: You are about to permanently delete {0} books and all their files "
-"from your computer.\n"
+"WARNING: You are about to permanently delete {0} books and all their files from your computer.\n"
 "This action CANNOT be undone."
 msgstr[0] ""
-"ADVERTENCIA: Se eliminará permanentemente '{0}' y todos sus archivos del "
-"equipo.\n"
+"ADVERTENCIA: Se eliminará permanentemente '{0}' y todos sus archivos del equipo.\n"
 "Esta acción NO se puede deshacer."
 msgstr[1] ""
-"ADVERTENCIA: Se eliminarán permanentemente {0} libros y todos sus archivos "
-"del equipo.\n"
+"ADVERTENCIA: Se eliminarán permanentemente {0} libros y todos sus archivos del equipo.\n"
 "Esta acción NO se puede deshacer."
 
 #: frames/library/actions/book_actions.py:219
@@ -1361,8 +1306,7 @@ msgid_plural "{0} books marked as finished."
 msgstr[0] "Marcado como finalizado."
 msgstr[1] "{0} libros marcados como finalizados."
 
-#: frames/library/actions/book_actions.py:379
-#: frames/library/actions/book_actions.py:405
+#: frames/library/actions/book_actions.py:379 frames/library/actions/book_actions.py:405
 msgid "Error updating book status."
 msgstr "Error al actualizar el estado del libro."
 
@@ -1406,23 +1350,19 @@ msgstr "Libro(s) movido(s)."
 msgid "Error moving books."
 msgstr "Error al mover los libros."
 
-#: frames/library/actions/shelf_actions.py:50
-#: frames/library/menu_handlers.py:30
+#: frames/library/actions/shelf_actions.py:50 frames/library/menu_handlers.py:30
 msgid "Enter name for new shelf:"
-msgstr "Introducir un nombre para el nuevo estante:"
+msgstr "Introduzca un nombre para el nuevo estante:"
 
 #: frames/library/actions/shelf_actions.py:59
 msgid "Shelf created and book(s) moved."
 msgstr "Estante creado y libro(s) movido(s)."
 
-#: frames/library/actions/shelf_actions.py:62
-#: frames/library/actions/shelf_actions.py:95
-#: frames/library/menu_handlers.py:45
+#: frames/library/actions/shelf_actions.py:62 frames/library/actions/shelf_actions.py:95 frames/library/menu_handlers.py:45
 msgid "Error: A shelf with this name already exists."
 msgstr "Error: Ya existe un estante con este nombre."
 
-#: frames/library/actions/shelf_actions.py:65
-#: frames/library/menu_handlers.py:48
+#: frames/library/actions/shelf_actions.py:65 frames/library/menu_handlers.py:48
 msgid "Error creating shelf."
 msgstr "Error al crear el estante."
 
@@ -1432,7 +1372,7 @@ msgstr "No se puede renombrar el estante predeterminado."
 
 #: frames/library/actions/shelf_actions.py:86
 msgid "Enter new name for shelf:"
-msgstr "Introducir un nuevo nombre para el estante:"
+msgstr "Introduzca un nuevo nombre para el estante:"
 
 #: frames/library/actions/shelf_actions.py:86
 msgid "Rename Shelf"
@@ -1452,25 +1392,17 @@ msgstr "No se puede eliminar el estante predeterminado."
 
 #: frames/library/actions/shelf_actions.py:128
 #, python-brace-format
-msgid ""
-"Are you sure you want to delete shelf '{0}'? This only works if the shelf is "
-"empty."
-msgid_plural ""
-"Are you sure you want to delete {0} shelves? Only empty shelves will be "
-"deleted."
-msgstr[0] ""
-"¿Confirmar la eliminación del estante '{0}'? Esto solo funciona si el "
-"estante está vacío."
-msgstr[1] ""
-"¿Confirmar la eliminación de {0} estantes? Solo se eliminarán los estantes "
-"vacíos."
+msgid "Are you sure you want to delete shelf '{0}'? This only works if the shelf is empty."
+msgid_plural "Are you sure you want to delete {0} shelves? Only empty shelves will be deleted."
+msgstr[0] "¿Confirmar la eliminación del estante '{0}'? Esto solo funciona si el estante está vacío."
+msgstr[1] "¿Confirmar la eliminación de {0} estantes? Solo se eliminarán los estantes vacíos."
 
 #: frames/library/actions/shelf_actions.py:153
 #, python-brace-format
 msgid "1 shelf deleted. {1} failed (not empty)."
 msgid_plural "{0} shelves deleted. {1} failed (not empty)."
-msgstr[0] "1 estante eliminado. {1} fallido (no está vacío)."
-msgstr[1] "{0} estantes eliminados. {1} fallidos (no están vacíos)."
+msgstr[0] "1 estante eliminado. No se pudieron eliminar: {1} (no están vacíos)."
+msgstr[1] "{0} estantes eliminados. No se pudieron eliminar: {1} (no están vacíos)."
 
 #: frames/library/actions/shelf_actions.py:159
 #, python-brace-format
@@ -1505,11 +1437,11 @@ msgstr "Marcar como &no finalizado"
 
 #: frames/library/context_handlers.py:135
 msgid "Mark as &Finished"
-msgstr "Marcar como &finalizado"
+msgstr "Marcar como fina&lizado"
 
 #: frames/library/context_handlers.py:140
 msgid "&Rename Book..."
-msgstr "&Renombrar libro..."
+msgstr "Renom&brar libro..."
 
 #: frames/library/context_handlers.py:144
 msgid "Properties..."
@@ -1557,7 +1489,7 @@ msgstr "&Añadir libro..."
 
 #: frames/library/context_handlers.py:236
 msgid "&Refresh"
-msgstr "&Actualizar"
+msgstr "Act&ualizar"
 
 #: frames/library/history_manager.py:72
 msgid "Error loading history."
@@ -1583,7 +1515,7 @@ msgstr "Reproduciendo último libro: {0}"
 
 #: frames/library/hotkey_manager.py:147
 msgid "Please select a book to pin or unpin."
-msgstr "Seleccionar un libro para fijar o desfijar."
+msgstr "Seleccione un libro para fijar o desfijar."
 
 #: frames/library/hotkey_manager.py:179
 msgid "pinned"
@@ -1601,7 +1533,7 @@ msgstr "{0} {1}."
 #: frames/library/hotkey_manager.py:183
 #, python-brace-format
 msgid "{0} books {1}."
-msgstr "{0} libros {1}."
+msgstr "Libros con estado «{1}»: {0}."
 
 #: frames/library/hotkey_manager.py:189
 msgid "Error changing pin state."
@@ -1629,8 +1561,7 @@ msgstr "Ya está en Libros finalizados"
 msgid "Error loading library data."
 msgstr "Error al cargar los datos de la biblioteca."
 
-#: frames/library/list_manager.py:139 frames/library/list_manager.py:147
-#: frames/library/list_manager.py:154
+#: frames/library/list_manager.py:139 frames/library/list_manager.py:147 frames/library/list_manager.py:154
 #, python-brace-format
 msgid "{0} ({1}) [{2}]"
 msgstr "{0} ({1}) [{2}]"
@@ -1720,27 +1651,24 @@ msgstr ""
 "Fallo al exportar la base de datos.\n"
 "Error: {0}"
 
-#: frames/library/menu_handlers.py:148 frames/library/menu_handlers.py:188
-#: frames/library_frame.py:396 frames/library_frame.py:471
-#: frames/library_frame.py:482 updater.py:217 updater.py:268
+#: frames/library/menu_handlers.py:148 frames/library/menu_handlers.py:188 frames/library_frame.py:396 frames/library_frame.py:471 frames/library_frame.py:482 updater.py:217
+#: updater.py:268
 msgid "Error"
 msgstr "Error"
 
 #: frames/library/menu_handlers.py:158
 msgid ""
-"WARNING: Importing a database will overwrite your current library and "
-"settings.\n"
+"WARNING: Importing a database will overwrite your current library and settings.\n"
 "This action cannot be undone.\n"
 "\n"
 "The application will close immediately after import.\n"
 "Do you want to continue?"
 msgstr ""
-"ADVERTENCIA: Importar una base de datos sobrescribirá la biblioteca y la "
-"configuración actuales.\n"
+"ADVERTENCIA: Importar una base de datos sobrescribirá la biblioteca y la configuración actuales.\n"
 "Esta acción no se puede deshacer.\n"
 "\n"
 "La aplicación se cerrará inmediatamente después de la importación.\n"
-"¿Desea Continuar?"
+"¿Desea continuar?"
 
 #: frames/library/menu_handlers.py:163
 msgid "Confirm Import"
@@ -1760,7 +1688,7 @@ msgid ""
 "Please restart AudioShelf."
 msgstr ""
 "Base de datos importada correctamente.\n"
-"Por favor reinicie AudioShelf."
+"Por favor, reinicie AudioShelf."
 
 #: frames/library/menu_handlers.py:180
 msgid "Import Complete"
@@ -1791,12 +1719,12 @@ msgstr "No se encontraron elementos válidos."
 #: frames/library/menu_handlers.py:267
 #, python-brace-format
 msgid "1 book added ({0} failed)."
-msgstr "1 libro añadido ({0} fallido)."
+msgstr "1 libro añadido (no se pudieron añadir: {0})."
 
 #: frames/library/menu_handlers.py:269
 #, python-brace-format
 msgid "{0} books added ({1} failed)."
-msgstr "{0} libros añadidos ({1} fallidos)."
+msgstr "{0} libros añadidos (no se pudieron añadir: {1})."
 
 #: frames/library/menu_handlers.py:272
 msgid "1 book added."
@@ -1832,15 +1760,14 @@ msgid ""
 "\n"
 "Are you sure you want to reset your library?"
 msgstr ""
-"ADVERTENCIA: Esto eliminará TODOS los libros, estantes e historial de "
-"AudioShelf.\n"
+"ADVERTENCIA: Esto eliminará TODOS los libros, estantes e historial de AudioShelf.\n"
 "Los archivos de audio en el disco NO se eliminarán.\n"
 "\n"
 "¿Confirmar el restablecimiento de la biblioteca?"
 
 #: frames/library/menu_handlers.py:331
 msgid "Clear Library"
-msgstr "Eliminar biblioteca"
+msgstr "Vaciar biblioteca"
 
 #: frames/library/menu_handlers.py:333
 msgid "Yes, remove all books and reset the library"
@@ -1852,15 +1779,15 @@ msgstr "Eliminar todo"
 
 #: frames/library/menu_handlers.py:344
 msgid "Clearing library..."
-msgstr "Eliminando biblioteca..."
+msgstr "Vaciando biblioteca..."
 
 #: frames/library/menu_handlers.py:348
 msgid "Library cleared successfully."
-msgstr "Biblioteca eliminada correctamente."
+msgstr "Biblioteca vaciada correctamente."
 
 #: frames/library/menu_handlers.py:357
 msgid "Error clearing library."
-msgstr "Error al eliminar la biblioteca."
+msgstr "Error al vaciar la biblioteca."
 
 #: frames/library/search_handlers.py:85
 msgid "Searching..."
@@ -1885,7 +1812,7 @@ msgstr "Error al crear la lista de reproducción de búsqueda."
 
 #: frames/library/task_handlers.py:51
 msgid "Choose a book folder to add..."
-msgstr "Seleccionar una carpeta de libros para añadir..."
+msgstr "Seleccione una carpeta de libros para añadir..."
 
 #: frames/library/task_handlers.py:70
 msgid "Audio Files"
@@ -1897,7 +1824,7 @@ msgstr "Todos los archivos"
 
 #: frames/library/task_handlers.py:72
 msgid "Choose an audio file..."
-msgstr "Seleccionar un archivo de audio..."
+msgstr "Seleccione un archivo de audio..."
 
 #: frames/library/task_handlers.py:94
 msgid "Invalid path or file does not exist."
@@ -1945,7 +1872,7 @@ msgstr "Ya se está procesando. Por favor, espere."
 
 #: frames/library/task_handlers.py:439
 msgid "Checking for missing books... Please wait."
-msgstr "Buscando libros faltantes... Por favor espere."
+msgstr "Buscando libros faltantes... Por favor, espere."
 
 #: frames/library/task_handlers.py:453
 msgid "Error checking for missing books."
@@ -1957,12 +1884,8 @@ msgstr "No se encontraron libros faltantes."
 
 #: frames/library/task_handlers.py:478
 #, python-brace-format
-msgid ""
-"Found {0} books whose folders seem to be missing. Remove them from the "
-"library?"
-msgstr ""
-"Se encontraron {0} libros con carpetas faltantes. ¿Eliminarlos de la "
-"biblioteca?"
+msgid "Found {0} books whose folders seem to be missing. Remove them from the library?"
+msgstr "Se encontraron {0} libros con carpetas faltantes. ¿Eliminarlos de la biblioteca?"
 
 #: frames/library/task_handlers.py:483
 msgid "Clear Missing Books"
@@ -1995,7 +1918,7 @@ msgstr "Buscar:"
 
 #: frames/library_frame.py:145
 msgid "Type to filter books or shelves"
-msgstr "Escribe para filtrar libros o estantes"
+msgstr "Escriba para filtrar libros o estantes"
 
 #: frames/library_frame.py:163 frames/library_frame.py:164
 msgid "Library"
@@ -2019,7 +1942,7 @@ msgstr "Crear &nuevo estante...\tCtrl+N"
 
 #: frames/library_frame.py:336
 msgid "&Refresh Library\tF5"
-msgstr "&Actualizar biblioteca\tF5"
+msgstr "Act&ualizar biblioteca\tF5"
 
 #: frames/library_frame.py:339
 msgid "&Exit\tAlt+F4"
@@ -2035,11 +1958,11 @@ msgstr "Eliminar libros faltantes..."
 
 #: frames/library_frame.py:348
 msgid "Clear Library..."
-msgstr "Eliminar biblioteca..."
+msgstr "Vaciar biblioteca..."
 
 #: frames/library_frame.py:353
 msgid "&Backup Database..."
-msgstr "&Copia de la base de datos..."
+msgstr "&Copia de seguridad de la base de datos..."
 
 #: frames/library_frame.py:356
 msgid "&Import Database..."
@@ -2047,7 +1970,7 @@ msgstr "&Importar base de datos..."
 
 #: frames/library_frame.py:361
 msgid "&Settings..."
-msgstr "&Configuración..."
+msgstr "Confi&guración..."
 
 #: frames/library_frame.py:363
 msgid "&Tools"
@@ -2063,7 +1986,7 @@ msgstr "&Atajos de teclado...\tShift+F1"
 
 #: frames/library_frame.py:374
 msgid "Check for &Updates..."
-msgstr "Buscar &actualizaciones..."
+msgstr "Buscar act&ualizaciones..."
 
 #: frames/library_frame.py:377
 msgid "What's &New..."
@@ -2075,7 +1998,7 @@ msgstr "Abrir &carpeta de registros"
 
 #: frames/library_frame.py:383
 msgid "&About AudioShelf..."
-msgstr "&Acerca de AudioShelf..."
+msgstr "Ace&rca de AudioShelf..."
 
 #: frames/library_frame.py:385
 msgid "&Help"
@@ -2176,7 +2099,7 @@ msgstr "Libro desconocido"
 
 #: frames/player/book_loader.py:93
 msgid "Error loading book data. Please check logs."
-msgstr "Error al cargar los datos del libro. Por favor revise el registro."
+msgstr "Error al cargar los datos del libro. Por favor, revise el registro."
 
 #: frames/player/book_loader.py:93
 msgid "Load Error"
@@ -2313,7 +2236,7 @@ msgstr "0 dB"
 
 #: frames/player/equalizer_frame.py:160
 msgid "&Enable Equalizer (E)"
-msgstr "&Activar ecualizador (E)"
+msgstr "Acti&var ecualizador (E)"
 
 #: frames/player/equalizer_frame.py:161
 msgid "&Reset"
@@ -2329,7 +2252,7 @@ msgstr "Restablecer"
 
 #: frames/player/equalizer_frame.py:259
 msgid "Enter a name for this preset:"
-msgstr "Introducir un nombre para este ajuste:"
+msgstr "Introduzca un nombre para este ajuste:"
 
 #: frames/player/equalizer_frame.py:259
 msgid "Save Preset"
@@ -2377,15 +2300,14 @@ msgstr "Reproducido {0} de {1}"
 msgid "Time copied."
 msgstr "Tiempo copiado."
 
-#: frames/player/info.py:81 frames/player/info.py:107
-#: frames/player/seek_logic.py:95 frames/player/seek_logic.py:106
+#: frames/player/info.py:81 frames/player/info.py:107 frames/player/seek_logic.py:95 frames/player/seek_logic.py:106
 msgid "File duration not yet known."
 msgstr "Aún no se conoce la duración del archivo."
 
 #: frames/player/info.py:91 frames/player/info.py:212
 #, python-brace-format
 msgid "{0} remaining of {1}"
-msgstr "{0} de {1} restantes"
+msgstr "Quedan {0} de {1}"
 
 #: frames/player/info.py:110 frames/player/info.py:226
 msgid "Playback speed is zero."
@@ -2414,8 +2336,7 @@ msgstr "{0} minutos {1} segundos restantes hasta: {2}"
 msgid "{0} seconds remaining until: {1}"
 msgstr "{0} segundos restantes hasta: {1}"
 
-#: frames/player/info.py:183 frames/player/info.py:201
-#: frames/player/info.py:220
+#: frames/player/info.py:183 frames/player/info.py:201 frames/player/info.py:220
 msgid "Book duration data not available."
 msgstr "Datos de duración del libro no disponibles."
 
@@ -2483,7 +2404,7 @@ msgstr "Siguiente marcador: {0}"
 
 #: frames/player/navigation.py:85
 msgid "End of bookmarks reached."
-msgstr "Final de los marcadores alcanzado."
+msgstr "No hay más marcadores."
 
 #: frames/player/navigation.py:88
 msgid "Error finding next bookmark."
@@ -2496,7 +2417,7 @@ msgstr "Marcador anterior: {0}"
 
 #: frames/player/navigation.py:118
 msgid "Start of bookmarks reached."
-msgstr "Inicio de los marcadores alcanzado."
+msgstr "No hay marcadores anteriores."
 
 #: frames/player/navigation.py:121
 msgid "Error finding previous bookmark."
@@ -2515,8 +2436,7 @@ msgstr "Final de la lista de la biblioteca alcanzado."
 msgid "Next book: {0}"
 msgstr "Siguiente libro: {0}"
 
-#: frames/player/navigation.py:147 frames/player/navigation.py:150
-#: frames/player/navigation.py:176 frames/player/navigation.py:179
+#: frames/player/navigation.py:147 frames/player/navigation.py:150 frames/player/navigation.py:176 frames/player/navigation.py:179
 msgid "Error switching book."
 msgstr "Error al cambiar de libro."
 
@@ -2527,12 +2447,12 @@ msgstr "Inicio de la lista de la biblioteca alcanzado."
 #: frames/player/navigation.py:170
 #, python-brace-format
 msgid "Previous book: {0}"
-msgstr "Anterior libro: {0}"
+msgstr "Libro anterior: {0}"
 
 #: frames/player/navigation.py:202
 #, python-brace-format
 msgid "Already playing: {0}"
-msgstr "Ya está Reproduciendo: {0}"
+msgstr "Ya se está reproduciendo: {0}"
 
 #: frames/player/navigation.py:216
 msgid "Error switching to pinned book."
@@ -2597,8 +2517,7 @@ msgstr "Saltando a 30 segundos del final"
 msgid "Speed limit reached"
 msgstr "Límite de velocidad alcanzado"
 
-#: frames/player/speed_logic.py:49 frames/player/speed_logic.py:86
-#: frames/player/speed_logic.py:92 frames/player/speed_logic.py:116
+#: frames/player/speed_logic.py:49 frames/player/speed_logic.py:86 frames/player/speed_logic.py:92 frames/player/speed_logic.py:116
 #, python-brace-format
 msgid "Speed {0}x"
 msgstr "Velocidad {0}x"
@@ -2610,7 +2529,7 @@ msgstr "Velocidad restaurada a {0}x"
 
 #: frames/player/speed_logic.py:112
 msgid "Speed reset to 1.0x"
-msgstr "Velocidad reestablecida a 1.0x"
+msgstr "Velocidad restablecida a 1.0x"
 
 #: frames/player/volume_logic.py:23
 #, python-brace-format
@@ -2640,27 +2559,20 @@ msgid "Verbosity: {0}"
 msgstr "Detalle: {0}"
 
 #: playback/engine_factory.py:65
-msgid ""
-"The playback engine (libmpv) is not installed or could not be loaded. Please "
-"reinstall the application."
-msgstr ""
-"El motor de reproducción (libmpv) no está instalado o no se pudo cargar. Por "
-"favor, reinstale la aplicación."
+msgid "The playback engine (libmpv) is not installed or could not be loaded. Please reinstall the application."
+msgstr "El motor de reproducción (libmpv) no está instalado o no se pudo cargar. Por favor, reinstale la aplicación."
 
 #: playback/engine_factory.py:68
 #, python-brace-format
 msgid "An unexpected error occurred while initializing the playback engine: {}"
-msgstr ""
-"Ocurrió un error inesperado al inicializar el motor de reproducción: {}"
+msgstr "Ocurrió un error inesperado al inicializar el motor de reproducción: {}"
 
 #: playback/mpv_engine.py:70
 msgid ""
-"Critical Error: The playback engine (libmpv-2.dll) is missing or "
-"incompatible.\n"
+"Critical Error: The playback engine (libmpv-2.dll) is missing or incompatible.\n"
 "Please reinstall the application."
 msgstr ""
-"Error crítico: El motor de reproducción (libmpv-2.dll) falta o es "
-"incompatible.\n"
+"Error crítico: El motor de reproducción (libmpv-2.dll) falta o es incompatible.\n"
 "Por favor, reinstale la aplicación."
 
 #: playback/mpv_engine.py:73
